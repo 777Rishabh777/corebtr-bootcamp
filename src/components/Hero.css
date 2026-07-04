@@ -363,10 +363,13 @@
   }
 
   .hero__ask-btn {
-    bottom: 12px;
-    right: 50%;
-    transform: translateX(50%);
+    position: relative;
+    bottom: auto;
+    right: auto;
+    transform: none;
+    margin-top: 16px;
     font-size: 0.8rem;
+    order: 5;
   }
 
   .hero__app-tab {
