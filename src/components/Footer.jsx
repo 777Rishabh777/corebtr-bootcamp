@@ -40,11 +40,8 @@ export default function Footer() {
 
         {/* Left: Brand + Newsletter */}
         <div className="footer__brand">
-          <a href="#" className="footer__logo" aria-label="CoreBTR Home">
-            <span className="footer__logo-text">
-              core<strong>BTR</strong>
-              <sup className="footer__logo-plus">+</sup>
-            </span>
+          <a href="#" className="footer__brand-logo" aria-label="CoreBTR Home">
+            <img src="/logo.png" alt="CoreBTR Logo" className="footer__logo-img" />
           </a>
 
           <p className="footer__newsletter-label">Newsletter</p>

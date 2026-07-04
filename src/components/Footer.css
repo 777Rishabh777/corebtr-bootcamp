@@ -24,26 +24,18 @@
   gap: 14px;
 }
 
-.footer__logo {
+.footer__brand-logo {
   display: inline-block;
   text-decoration: none;
 }
 
-.footer__logo-text {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 1.4rem;
-  color: #fff;
-}
-
-.footer__logo-text strong {
-  color: #fff;
-}
-
-.footer__logo-plus {
-  font-size: 0.6rem;
-  vertical-align: super;
-  color: #f5a623;
-  font-weight: 700;
+.footer__logo-img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+  /* Footer has a dark background (#0a0f1e). Convert the white background logo to white text on black, then use screen blend mode to make black transparent. */
+  filter: invert(1) grayscale(1) contrast(300%) brightness(200%);
+  mix-blend-mode: screen;
 }
 
 .footer__newsletter-label {

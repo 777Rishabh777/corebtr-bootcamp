@@ -37,40 +37,23 @@
   text-decoration: none;
 }
 
-.navbar__logo-text {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 1.25rem;
-  color: #fff;
-  position: relative;
-  transition: color 0.35s ease;
+.navbar__logo-img {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+  transition: filter 0.35s ease, mix-blend-mode 0.35s ease;
 }
 
-.navbar--scrolled .navbar__logo-text {
-  color: #1a56db;
+/* When navbar is transparent (black background), invert to white and screen the black out */
+.navbar:not(.navbar--scrolled) .navbar__logo-img {
+  filter: invert(1) grayscale(1) contrast(300%) brightness(200%);
+  mix-blend-mode: screen;
 }
 
-.navbar__logo-text strong {
-  color: inherit;
-}
-
-.navbar__logo-plus {
-  font-size: 0.65rem;
-  vertical-align: super;
-  color: #f5a623;
-  font-weight: 700;
-}
-
-.navbar__logo-tagline {
-  font-size: 0.58rem;
-  color: rgba(255,255,255,0.6);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  margin-top: 2px;
-  transition: color 0.35s ease;
-}
-
-.navbar--scrolled .navbar__logo-tagline {
-  color: #888;
+/* When navbar is scrolled (white background), remove background with multiply */
+.navbar--scrolled .navbar__logo-img {
+  filter: none;
+  mix-blend-mode: multiply;
 }
 
 /* ── Desktop links ── */

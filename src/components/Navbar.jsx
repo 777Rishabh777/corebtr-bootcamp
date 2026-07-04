@@ -49,11 +49,7 @@ export default function Navbar() {
       <div className="navbar__inner">
         {/* Logo */}
         <a href="#" className="navbar__logo" aria-label="CoreBTR Home">
-          <span className="navbar__logo-text">
-            core<strong>BTR</strong>
-            <sup className="navbar__logo-plus">+</sup>
-          </span>
-          <span className="navbar__logo-tagline">Believe. Trust. Revise</span>
+          <img src="/logo.png" alt="CoreBTR Logo" className="navbar__logo-img" />
         </a>
 
         {/* Desktop nav */}
