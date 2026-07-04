@@ -46,7 +46,7 @@ export default function Navbar() {
 
   return (
     <header className={`navbar${scrolled ? ' navbar--scrolled' : ''}`} id="navbar">
-      <div className="navbar__inner container">
+      <div className="navbar__inner">
         {/* Logo */}
         <a href="#" className="navbar__logo" aria-label="CoreBTR Home">
           <span className="navbar__logo-text">

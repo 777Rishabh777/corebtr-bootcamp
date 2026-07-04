@@ -8,12 +8,14 @@
   left: 0;
   right: 0;
   z-index: 1000;
-  background: #fff;
-  border-bottom: 1px solid #e8edf4;
-  transition: box-shadow 0.25s ease, background 0.25s ease;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: background 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
 .navbar--scrolled {
+  background: #ffffff;
+  border-bottom-color: #e8edf4;
   box-shadow: 0 2px 20px rgba(0, 0, 0, 0.09);
 }
 
@@ -22,6 +24,8 @@
   align-items: center;
   gap: 16px;
   height: 64px;
+  padding-inline: 5%;
+  width: 100%;
 }
 
 /* ── Logo ── */
@@ -36,12 +40,17 @@
 .navbar__logo-text {
   font-family: 'Montserrat', sans-serif;
   font-size: 1.25rem;
-  color: #1a56db;
+  color: #fff;
   position: relative;
+  transition: color 0.35s ease;
+}
+
+.navbar--scrolled .navbar__logo-text {
+  color: #1a56db;
 }
 
 .navbar__logo-text strong {
-  color: #1a56db;
+  color: inherit;
 }
 
 .navbar__logo-plus {
@@ -53,10 +62,15 @@
 
 .navbar__logo-tagline {
   font-size: 0.58rem;
-  color: #888;
+  color: rgba(255,255,255,0.6);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   margin-top: 2px;
+  transition: color 0.35s ease;
+}
+
+.navbar--scrolled .navbar__logo-tagline {
+  color: #888;
 }
 
 /* ── Desktop links ── */
@@ -71,7 +85,7 @@
 .navbar__link {
   font-size: 0.82rem;
   font-weight: 500;
-  color: #2d3a5c;
+  color: rgba(255,255,255,0.92);
   padding: 8px 9px;
   border-radius: 6px;
   white-space: nowrap;
@@ -79,7 +93,16 @@
   text-decoration: none;
 }
 
+.navbar--scrolled .navbar__link {
+  color: #2d3a5c;
+}
+
 .navbar__link:hover {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+}
+
+.navbar--scrolled .navbar__link:hover {
   background: #eef3ff;
   color: #1a56db;
 }
@@ -101,7 +124,7 @@
   cursor: pointer;
   font-size: 0.82rem;
   font-weight: 500;
-  color: #2d3a5c;
+  color: rgba(255,255,255,0.92);
   padding: 8px 9px;
   border-radius: 6px;
   display: flex;
@@ -111,14 +134,23 @@
   transition: background 0.18s, color 0.18s;
 }
 
+.navbar--scrolled .navbar__link--btn {
+  color: #2d3a5c;
+}
+
 .navbar__link--btn:hover {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+}
+
+.navbar--scrolled .navbar__link--btn:hover {
   background: #eef3ff;
   color: #1a56db;
 }
 
 .navbar__caret {
   font-size: 0.65rem;
-  opacity: 0.6;
+  opacity: 0.7;
 }
 
 .navbar__dropdown {
@@ -152,6 +184,14 @@
   flex-shrink: 0;
   font-size: 0.8rem;
   padding: 9px 18px;
+  background: #1a56db;
+  color: #fff;
+  border-radius: 6px;
+  transition: background 0.2s, opacity 0.35s;
+}
+
+.navbar__cta:hover {
+  background: #1343b0;
 }
 
 /* ── Hamburger ── */
@@ -171,9 +211,13 @@
   display: block;
   height: 2px;
   width: 24px;
-  background: #2d3a5c;
+  background: #fff;
   border-radius: 2px;
-  transition: transform 0.25s ease, opacity 0.25s ease;
+  transition: transform 0.25s ease, opacity 0.25s ease, background 0.35s ease;
+}
+
+.navbar--scrolled .navbar__hamburger span {
+  background: #2d3a5c;
 }
 
 .navbar__hamburger.active span:nth-child(1) {

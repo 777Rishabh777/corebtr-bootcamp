@@ -34,8 +34,11 @@ const FOOTER_LINKS = {
 export default function Footer() {
   return (
     <footer className="footer" role="contentinfo">
-      <div className="footer__top container">
-        {/* Logo */}
+
+      {/* Top row — no container wrapper so it fills 100% */}
+      <div className="footer__top">
+
+        {/* Left: Brand + Newsletter */}
         <div className="footer__brand">
           <a href="#" className="footer__logo" aria-label="CoreBTR Home">
             <span className="footer__logo-text">
@@ -43,6 +46,7 @@ export default function Footer() {
               <sup className="footer__logo-plus">+</sup>
             </span>
           </a>
+
           <p className="footer__newsletter-label">Newsletter</p>
           <div className="footer__newsletter">
             <input
@@ -52,13 +56,16 @@ export default function Footer() {
               aria-label="Newsletter email input"
               id="newsletter-email"
             />
-            <button className="footer__newsletter-btn btn btn-accent" id="newsletter-submit-btn">
+            <button
+              className="footer__newsletter-btn btn btn-accent"
+              id="newsletter-submit-btn"
+            >
               Subscribe
             </button>
           </div>
         </div>
 
-        {/* Links */}
+        {/* Right: 4-column link groups */}
         <div className="footer__links">
           {Object.entries(FOOTER_LINKS).map(([group, links]) => (
             <div key={group} className="footer__col">
@@ -77,7 +84,8 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="footer__bottom container">
+      {/* Bottom copyright — no container, fills full width */}
+      <div className="footer__bottom">
         <p className="footer__copy">
           © 2026 CoreBTR, All rights reserved. | Designed &amp; Managed By:{' '}
           <a href="#" className="footer__copy-link">
@@ -85,6 +93,7 @@ export default function Footer() {
           </a>
         </p>
       </div>
+
     </footer>
   )
 }

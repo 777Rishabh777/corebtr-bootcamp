@@ -1,4 +1,5 @@
 import React from 'react'
+import useScrollReveal from '../hooks/useScrollReveal'
 import './Programs.css'
 
 const PROGRAM_1_FEATURES = [
@@ -37,10 +38,12 @@ function CheckIcon() {
   )
 }
 
-function ProgramCard({ number, title, subtitle, features, fee, accentColor, closed }) {
+function ProgramCard({ number, subtitle, features, fee, accentColor }) {
+  const ref = useScrollReveal({ threshold: 0.08 })
   return (
     <article
-      className={`prog-card prog-card--${accentColor}`}
+      className={`prog-card prog-card--${accentColor} reveal`}
+      ref={ref}
       aria-label={`Program ${number}`}
     >
       <div className="prog-card__header">
@@ -75,11 +78,15 @@ function ProgramCard({ number, title, subtitle, features, fee, accentColor, clos
 }
 
 export default function Programs() {
+  const headRef = useScrollReveal()
+  const bannerRef = useScrollReveal()
+  const noticeRef = useScrollReveal({ threshold: 0.05 })
+
   return (
     <section className="programs section" id="programs" aria-labelledby="programs-title">
       <div className="container">
         {/* Header */}
-        <div className="text-center" style={{ marginBottom: '48px' }}>
+        <div className="text-center reveal" ref={headRef} style={{ marginBottom: '48px' }}>
           <h2 className="section-title" id="programs-title">
             Core<span>BTR</span> NEET PG T&amp;D Bootcamp at Vidya Jeevan
           </h2>
@@ -116,7 +123,7 @@ export default function Programs() {
         </div>
 
         {/* Notice banner */}
-        <div className="programs__banner">
+        <div className="programs__banner reveal" ref={bannerRef}>
           <p className="programs__banner-title">
             Registrations will be on First come-first serve basis
           </p>
@@ -128,7 +135,7 @@ export default function Programs() {
         </div>
 
         {/* Important notice */}
-        <div className="programs__notice" role="alert">
+        <div className="programs__notice reveal" ref={noticeRef} role="alert">
           <h4 className="programs__notice-title">Important Notice</h4>
           <ul className="programs__notice-list">
             <li>

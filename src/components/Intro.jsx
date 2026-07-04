@@ -1,10 +1,13 @@
 import React from 'react'
+import useScrollReveal from '../hooks/useScrollReveal'
 import './Intro.css'
 
 export default function Intro() {
+  const ref = useScrollReveal()
+
   return (
     <section className="intro section" id="bootcamp" aria-labelledby="intro-title">
-      <div className="container text-center">
+      <div className="container text-center reveal" ref={ref}>
         <h2 className="section-title" id="intro-title">
           Core<span>BTR</span> Bootcamp
         </h2>
