@@ -1,0 +1,17 @@
+/* ============================================
+   Schedule Section
+   ============================================ */
+
+.schedule {
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border);
+}
+
+.schedule .section-title span {
+  color: var(--color-primary);
+}
+
+.schedule__btn {
+  margin-top: 28px;
+  padding: 12px 36px;
+}

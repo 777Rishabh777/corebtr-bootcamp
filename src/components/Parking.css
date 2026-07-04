@@ -1,0 +1,67 @@
+/* ============================================
+   Parking Section
+   ============================================ */
+
+.parking {
+  background: var(--color-bg);
+}
+
+.parking__box {
+  display: flex;
+  gap: 20px;
+  background: #fffbf0;
+  border: 1.5px solid #f5a623;
+  border-radius: var(--radius-md);
+  padding: 32px 36px;
+}
+
+.parking__icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  line-height: 1;
+  padding-top: 2px;
+}
+
+.parking__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.parking__title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #7a4a00;
+}
+
+.parking__divider {
+  height: 1px;
+  background: rgba(245,166,35,0.3);
+}
+
+.parking__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.parking__item-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #c17900;
+}
+
+.parking__item-desc {
+  font-size: 0.9rem;
+  color: #6b4f1a;
+  line-height: 1.65;
+}
+
+@media (max-width: 480px) {
+  .parking__box {
+    flex-direction: column;
+    padding: 24px 20px;
+  }
+}

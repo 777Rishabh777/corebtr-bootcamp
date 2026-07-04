@@ -1,0 +1,29 @@
+/* ============================================
+   Intro Section
+   ============================================ */
+
+.intro {
+  background: #fff;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.intro__lead {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1a56db;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.intro__body {
+  font-size: 1rem;
+  color: #444;
+  max-width: 720px;
+  margin-inline: auto;
+  line-height: 1.8;
+}
+
+.intro__highlight {
+  color: #1a56db;
+}

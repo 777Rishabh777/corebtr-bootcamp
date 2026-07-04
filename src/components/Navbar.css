@@ -1,0 +1,240 @@
+/* ============================================
+   Navbar Styles
+   ============================================ */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: #fff;
+  border-bottom: 1px solid #e8edf4;
+  transition: box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.navbar--scrolled {
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.09);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 64px;
+}
+
+/* ── Logo ── */
+.navbar__logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.navbar__logo-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.25rem;
+  color: #1a56db;
+  position: relative;
+}
+
+.navbar__logo-text strong {
+  color: #1a56db;
+}
+
+.navbar__logo-plus {
+  font-size: 0.65rem;
+  vertical-align: super;
+  color: #f5a623;
+  font-weight: 700;
+}
+
+.navbar__logo-tagline {
+  font-size: 0.58rem;
+  color: #888;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* ── Desktop links ── */
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.navbar__link {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #2d3a5c;
+  padding: 8px 9px;
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background 0.18s, color 0.18s;
+  text-decoration: none;
+}
+
+.navbar__link:hover {
+  background: #eef3ff;
+  color: #1a56db;
+}
+
+/* ── Dropdown item ── */
+.navbar__item {
+  position: relative;
+}
+
+.navbar__item--has-dropdown {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__link--btn {
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #2d3a5c;
+  padding: 8px 9px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+  transition: background 0.18s, color 0.18s;
+}
+
+.navbar__link--btn:hover {
+  background: #eef3ff;
+  color: #1a56db;
+}
+
+.navbar__caret {
+  font-size: 0.65rem;
+  opacity: 0.6;
+}
+
+.navbar__dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 6px 0;
+  min-width: 170px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  z-index: 200;
+}
+
+.navbar__dropdown-item {
+  display: block;
+  padding: 9px 16px;
+  font-size: 0.82rem;
+  color: #2d3a5c;
+  transition: background 0.15s, color 0.15s;
+}
+
+.navbar__dropdown-item:hover {
+  background: #eef3ff;
+  color: #1a56db;
+}
+
+/* ── CTA button ── */
+.navbar__cta {
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  padding: 9px 18px;
+}
+
+/* ── Hamburger ── */
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.navbar__hamburger span {
+  display: block;
+  height: 2px;
+  width: 24px;
+  background: #2d3a5c;
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.navbar__hamburger.active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.navbar__hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.navbar__hamburger.active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ── Mobile drawer ── */
+.navbar__mobile {
+  display: none;
+  flex-direction: column;
+  gap: 0;
+  background: #fff;
+  border-top: 1px solid #e8edf4;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.navbar__mobile--open {
+  max-height: 600px;
+}
+
+.navbar__mobile-link {
+  display: block;
+  padding: 13px 24px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #2d3a5c;
+  border-bottom: 1px solid #f0f4f9;
+  transition: background 0.15s;
+}
+
+.navbar__mobile-link:hover {
+  background: #eef3ff;
+  color: #1a56db;
+}
+
+.navbar__mobile-cta {
+  margin: 16px 24px 20px;
+  text-align: center;
+  justify-content: center;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .navbar__links {
+    display: none;
+  }
+  .navbar__cta {
+    display: none;
+  }
+  .navbar__hamburger {
+    display: flex;
+  }
+  .navbar__mobile {
+    display: flex;
+  }
+}

@@ -1,0 +1,230 @@
+/* ============================================
+   Programs Section
+   ============================================ */
+
+.programs {
+  background: var(--color-bg);
+}
+
+.programs__meta {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2d3a5c;
+  margin-top: 14px;
+  line-height: 1.7;
+}
+
+.programs__desc {
+  font-size: 0.95rem;
+  color: #555e7a;
+  margin-top: 10px;
+  line-height: 1.75;
+}
+
+/* ── Grid ── */
+.programs__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 32px;
+}
+
+/* ── Card ── */
+.prog-card {
+  background: #fff;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.prog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.11);
+}
+
+.prog-card--gold {
+  border-color: #f5a623;
+}
+
+.prog-card--blue {
+  border-color: #1a56db;
+}
+
+.prog-card__header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.prog-card__title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.prog-card--gold .prog-card__title {
+  color: #f5a623;
+}
+
+.prog-card--blue .prog-card__title {
+  color: #1a56db;
+}
+
+.prog-card__divider {
+  height: 2px;
+  background: currentColor;
+  opacity: 0.2;
+}
+
+.prog-card--gold .prog-card__divider {
+  background: #f5a623;
+}
+
+.prog-card--blue .prog-card__divider {
+  background: #1a56db;
+}
+
+.prog-card__subtitle {
+  font-size: 0.88rem;
+  color: #666;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* ── Features list ── */
+.prog-card__features {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.prog-card__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+.prog__check-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── Footer ── */
+.prog-card__footer {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.prog-card__fee {
+  font-size: 1rem;
+  color: #333;
+  text-align: center;
+}
+
+.prog-card__fee strong {
+  color: #1a56db;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.prog-card--gold .prog-card__fee strong {
+  color: #f5a623;
+}
+
+/* ── CTA button ── */
+.prog-card__cta {
+  padding: 14px;
+  border-radius: 6px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.prog-card__cta--gold {
+  background: #f5a623;
+  color: #fff;
+}
+
+.prog-card__cta--blue {
+  background: #1a56db;
+  color: #fff;
+}
+
+/* ── Banner ── */
+.programs__banner {
+  background: #1a56db;
+  border-radius: 12px;
+  padding: 28px 32px;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.programs__banner-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.programs__banner-sub {
+  font-size: 0.92rem;
+  color: #f5a623;
+  line-height: 1.7;
+}
+
+/* ── Important notice ── */
+.programs__notice {
+  border-left: 4px solid #e53e3e;
+  background: #fff8f8;
+  border-radius: 0 10px 10px 0;
+  padding: 20px 24px;
+}
+
+.programs__notice-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #e53e3e;
+  margin-bottom: 12px;
+}
+
+.programs__notice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: disc;
+  padding-left: 18px;
+}
+
+.programs__notice-list li {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.55;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .programs__grid {
+    grid-template-columns: 1fr;
+  }
+}

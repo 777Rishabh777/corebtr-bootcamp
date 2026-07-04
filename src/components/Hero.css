@@ -1,0 +1,296 @@
+/* ============================================
+   Hero Section Styles
+   ============================================ */
+
+.hero {
+  position: relative;
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 64px; /* navbar height */
+}
+
+/* subtle radial glow */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 80%, rgba(26,86,219,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* ── Floating badge (bottom-left) ── */
+.hero__badge {
+  position: absolute;
+  bottom: 32px;
+  left: 24px;
+  background: #f5a623;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(245,166,35,0.45);
+  z-index: 10;
+  animation: badge-pulse 2.8s ease-in-out infinite;
+}
+
+@keyframes badge-pulse {
+  0%, 100% { box-shadow: 0 4px 16px rgba(245,166,35,0.45); }
+  50%       { box-shadow: 0 4px 28px rgba(245,166,35,0.70); }
+}
+
+/* ── Registration closed banner ── */
+.hero__closed-banner {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  z-index: 5;
+}
+
+.hero__closed-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.55);
+}
+
+.hero__closed-exam {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #f5a623;
+  letter-spacing: 0.06em;
+}
+
+/* ── Main body ── */
+.hero__body {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: flex-end;
+  gap: 0;
+  width: 100%;
+  max-width: 1180px;
+  padding-inline: 40px;
+  padding-bottom: 60px;
+  z-index: 2;
+}
+
+/* ── Left column ── */
+.hero__left {
+  padding-bottom: 40px;
+}
+
+.hero__title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.05;
+  text-align: left;
+}
+
+.hero__title-bootcamp {
+  font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+  display: block;
+}
+
+.hero__subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: rgba(255,255,255,0.6);
+  margin-top: 12px;
+  text-transform: uppercase;
+}
+
+.hero__tagline-sub {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.45);
+  margin-top: 6px;
+  font-style: italic;
+}
+
+/* ── Center: Doctor image ── */
+.hero__center {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero__doctor-img {
+  height: clamp(340px, 55vh, 520px);
+  width: auto;
+  object-fit: contain;
+  object-position: bottom;
+  filter: drop-shadow(0 0 60px rgba(255,255,255,0.05));
+  animation: hero-float 4s ease-in-out infinite;
+}
+
+@keyframes hero-float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}
+
+/* ── Right column ── */
+.hero__right {
+  text-align: right;
+  padding-bottom: 64px;
+}
+
+.hero__by {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.55);
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.hero__doctor-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.hero__tagline-box {
+  display: inline-block;
+  border: 2px solid rgba(255,255,255,0.75);
+  padding: 12px 18px;
+}
+
+.hero__tagline-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #fff;
+  text-transform: uppercase;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ── Ask me anything ── */
+.hero__ask-btn {
+  position: absolute;
+  bottom: 32px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1a1a1a;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.12);
+  transition: background 0.2s;
+  z-index: 10;
+}
+
+.hero__ask-btn:hover {
+  background: #2a2a2a;
+}
+
+.hero__ask-icon {
+  font-size: 1.1rem;
+}
+
+/* ── Get the App tab ── */
+.hero__app-tab {
+  position: fixed;
+  right: -36px;
+  top: 50%;
+  transform: translateY(-50%) rotate(90deg);
+  background: #f5a623;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 8px 16px;
+  border-radius: 6px 6px 0 0;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: -2px 0 12px rgba(0,0,0,0.2);
+  transition: right 0.2s;
+}
+
+.hero__app-tab:hover {
+  right: -30px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .hero__body {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 100px;
+    gap: 16px;
+  }
+
+  .hero__left {
+    padding-bottom: 0;
+    order: 2;
+  }
+
+  .hero__title {
+    text-align: center;
+  }
+
+  .hero__center {
+    order: 1;
+  }
+
+  .hero__doctor-img {
+    height: 280px;
+  }
+
+  .hero__right {
+    text-align: center;
+    padding-bottom: 0;
+    order: 3;
+  }
+
+  .hero__closed-banner {
+    top: 70px;
+  }
+
+  .hero__badge {
+    bottom: 100px;
+  }
+
+  .hero__ask-btn {
+    bottom: 24px;
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__body {
+    padding-inline: 20px;
+  }
+
+  .hero__doctor-img {
+    height: 220px;
+  }
+}
