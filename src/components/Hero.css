@@ -291,8 +291,18 @@
     height: auto;
     min-height: 100vh;
     justify-content: center;
-    padding-top: 72px;
-    padding-bottom: 40px;
+    padding-top: 110px; /* Prevent navbar overlap */
+    padding-bottom: 60px;
+  }
+
+  .hero__closed-banner {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin-bottom: 24px;
+    white-space: normal;
+    width: 90%;
   }
 
   .hero__body {
@@ -300,8 +310,7 @@
     justify-items: center;
     text-align: center;
     padding: 0 5%;
-    padding-bottom: 60px;
-    gap: 12px;
+    gap: 16px;
     align-items: center;
   }
 
@@ -314,23 +323,22 @@
   .hero__title {
     text-align: center;
     align-items: center;
-    font-size: clamp(2.2rem, 8vw, 3rem);
+    font-size: clamp(2rem, 8vw, 3rem);
   }
 
   .hero__title-bootcamp {
-    font-size: clamp(2.4rem, 9vw, 3.2rem);
+    font-size: clamp(2.2rem, 9vw, 3.2rem);
   }
 
   .hero__center {
     height: auto;
     min-height: auto;
     order: 1;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
   }
 
   .hero__doctor-img {
-    height: clamp(200px, 40vw, 280px) !important;
-    /* override JS inline style on mobile */
+    height: clamp(180px, 35vw, 250px) !important;
     transition: none;
   }
 
@@ -338,7 +346,7 @@
     text-align: center;
     padding: 0;
     order: 3;
-    margin-top: 20px;
+    margin-top: 24px;
   }
 
   .hero__doctor-name {
@@ -349,15 +357,9 @@
     position: relative;
     bottom: auto;
     left: auto;
-    margin-top: 20px;
+    margin-top: 30px;
     display: inline-block;
     order: 4;
-  }
-
-  .hero__closed-banner {
-    top: 74px;
-    white-space: normal;
-    width: 90%;
   }
 
   .hero__ask-btn {
@@ -366,11 +368,15 @@
     transform: translateX(50%);
     font-size: 0.8rem;
   }
+
+  .hero__app-tab {
+    display: none; /* Hide to prevent text overlay on small screens */
+  }
 }
 
 @media (max-width: 480px) {
   .hero {
-    padding-top: 60px;
+    padding-top: 90px;
   }
   .hero__title {
     font-size: 2rem;
@@ -381,9 +387,6 @@
   .hero__doctor-img {
     height: 180px !important;
     min-width: 200px;
-  }
-  .hero__closed-banner {
-    top: 60px;
   }
   .hero__tagline-box {
     padding: 10px 14px;
