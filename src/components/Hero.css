@@ -90,10 +90,35 @@
   padding: 0 3%;
 }
 
+/* ── Animations ── */
+@keyframes slideInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes imgSlideInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* ── Left: Title ── */
 .hero__left {
   padding-bottom: 80px;
   padding-right: 16px;
+  opacity: 0;
+  animation: slideInUp 0.8s ease-out forwards;
 }
 
 .hero__title {
@@ -136,6 +161,9 @@
   height: 100vh;
   min-height: 600px;
   overflow: hidden;
+  opacity: 0;
+  animation: imgSlideInUp 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation-delay: 0.3s;
 }
 
 .hero__doctor-img {
@@ -165,6 +193,9 @@
   text-align: right;
   padding-bottom: 80px;
   padding-left: 16px;
+  opacity: 0;
+  animation: slideInUp 0.8s ease-out forwards;
+  animation-delay: 0.15s;
 }
 
 .hero__by {

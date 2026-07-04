@@ -41,19 +41,17 @@
   height: 38px;
   width: auto;
   object-fit: contain;
-  transition: filter 0.35s ease, mix-blend-mode 0.35s ease;
+  transition: filter 0.35s ease;
 }
 
-/* When navbar is transparent (black background), invert to white and screen the black out */
+/* When navbar is transparent (black background), turn logo solid white */
 .navbar:not(.navbar--scrolled) .navbar__logo-img {
-  filter: invert(1) grayscale(1) contrast(300%) brightness(200%);
-  mix-blend-mode: screen;
+  filter: brightness(0) invert(1);
 }
 
-/* When navbar is scrolled (white background), remove background with multiply */
+/* When navbar is scrolled (white background), keep logo original colors */
 .navbar--scrolled .navbar__logo-img {
   filter: none;
-  mix-blend-mode: multiply;
 }
 
 /* ── Desktop links ── */
