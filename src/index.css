@@ -251,3 +251,30 @@ button {
     transition: none;
   }
 }
+
+/* ── Global Responsive ── */
+@media (max-width: 768px) {
+  .section {
+    padding-block: 50px;
+  }
+  .section-title {
+    font-size: clamp(1.4rem, 5vw, 1.8rem);
+  }
+  .section-sub {
+    font-size: 0.9rem;
+    padding-inline: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding-block: 40px;
+  }
+  .section-title {
+    font-size: clamp(1.2rem, 5vw, 1.5rem);
+  }
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.8rem;
+  }
+}

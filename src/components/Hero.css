@@ -314,16 +314,22 @@
   .hero__title {
     text-align: center;
     align-items: center;
+    font-size: clamp(2.2rem, 8vw, 3rem);
+  }
+
+  .hero__title-bootcamp {
+    font-size: clamp(2.4rem, 9vw, 3.2rem);
   }
 
   .hero__center {
     height: auto;
     min-height: auto;
     order: 1;
+    margin-bottom: 20px;
   }
 
   .hero__doctor-img {
-    height: clamp(220px, 45vw, 320px) !important;
+    height: clamp(200px, 40vw, 280px) !important;
     /* override JS inline style on mobile */
     transition: none;
   }
@@ -332,6 +338,11 @@
     text-align: center;
     padding: 0;
     order: 3;
+    margin-top: 20px;
+  }
+
+  .hero__doctor-name {
+    font-size: clamp(1.4rem, 5vw, 2rem);
   }
 
   .hero__badge {
@@ -358,7 +369,36 @@
 }
 
 @media (max-width: 480px) {
+  .hero {
+    padding-top: 60px;
+  }
+  .hero__title {
+    font-size: 2rem;
+  }
+  .hero__title-bootcamp {
+    font-size: 2.2rem;
+  }
   .hero__doctor-img {
-    height: 200px !important;
+    height: 180px !important;
+    min-width: 200px;
+  }
+  .hero__closed-banner {
+    top: 60px;
+  }
+  .hero__tagline-box {
+    padding: 10px 14px;
+  }
+  .hero__tagline-text {
+    font-size: 0.75rem;
+  }
+  .hero__badge {
+    padding: 8px 16px;
+    font-size: 0.7rem;
+  }
+  .hero__closed-exam {
+    font-size: 0.85rem;
+  }
+  .hero__closed-label {
+    font-size: 0.65rem;
   }
 }

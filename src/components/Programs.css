@@ -226,5 +226,41 @@
 @media (max-width: 768px) {
   .programs__grid {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .prog-card {
+    padding: 24px 20px;
+    gap: 16px;
+  }
+  .prog-card__title {
+    font-size: 1.15rem;
+  }
+  .prog-card__feature {
+    font-size: 0.85rem;
+  }
+  .programs__banner {
+    padding: 20px 24px;
+  }
+  .programs__notice {
+    padding: 16px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .programs__banner-title {
+    font-size: 1rem;
+  }
+  .programs__banner-sub {
+    font-size: 0.85rem;
+  }
+  .prog-card__fee {
+    font-size: 0.9rem;
+  }
+  .prog-card__fee strong {
+    font-size: 1rem;
+  }
+  .prog-card__cta {
+    padding: 12px;
+    font-size: 0.75rem;
   }
 }
